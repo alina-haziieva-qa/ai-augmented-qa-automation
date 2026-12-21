@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Node / JS
+node_modules/
+js-tests/test-results/
+js-tests/playwright-report/
+js-tests/blob-report/
+js-tests/playwright/.cache/
+js-tests/.auth/
+coverage/
+
+# Java / Gradle
+java-tests/build/
+java-tests/.gradle/
+*.class
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Claude Code personal settings
+.claude/settings.local.json
