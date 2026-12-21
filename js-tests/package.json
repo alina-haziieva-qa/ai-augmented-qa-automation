@@ -1,0 +1,24 @@
+{
+  "name": "js-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stack A: Playwright UI tests (OrangeHRM) and Jest API tests (Restful-booker)",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npm run test:api && npm run test:ui",
+    "test:ui": "playwright test",
+    "test:ui:headed": "playwright test --headed",
+    "test:ui:debug": "playwright test --ui",
+    "test:api": "jest",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10",
+    "jest": "^30.5.2"
+  }
+}
